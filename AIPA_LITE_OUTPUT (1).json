@@ -1,0 +1,55 @@
+{
+    "profile": {
+        "academic_score": 80.0,
+        "language_score": 72.22,
+        "budget_score": 75,
+        "overall_score": 75.74,
+        "risks": [
+            "IELTS not completed"
+        ]
+    },
+    "ranked_countries": [
+        [
+            "South Korea",
+            76.344
+        ],
+        [
+            "Germany",
+            76.305
+        ],
+        [
+            "Malaysia",
+            76.083
+        ],
+        [
+            "Japan",
+            76.0384
+        ],
+        [
+            "Canada",
+            75.97720000000001
+        ],
+        [
+            "UK",
+            75.916
+        ]
+    ],
+    "scholarships": [
+        {
+            "Scholarship": "DAAD EPOS (Germany)",
+            "Country": "Germany",
+            "Eligibility (%)": 100
+        },
+        {
+            "Scholarship": "KAIST GKS (Korea)",
+            "Country": "South Korea",
+            "Eligibility (%)": 100
+        },
+        {
+            "Scholarship": "MIS Malaysia International Scholarship",
+            "Country": "Malaysia",
+            "Eligibility (%)": 100
+        }
+    ],
+    "summary": "\nAIPA Final Recommendation Summary\n\nBest Country: South Korea\nCountry Fit Score: 76.34\n\nProfile Strengths:\n- Academic Score: 80.0\n- Language Score: 72.22\n- Budget Score: 75\n- Overall Readiness: 75.74\n\nScholarship Matches:\n- DAAD EPOS (Germany) (100% match)\n- KAIST GKS (Korea) (100% match)\n- MIS Malaysia International Scholarship (100% match)\n\nRecommendations:\n- Complete IELTS early.\n"
+}
